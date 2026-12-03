@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "s-trans.at" }],
+      "destination": "https://www.s-trans.at/:path*",
+      "permanent": true
+    }
+  ]
+}
